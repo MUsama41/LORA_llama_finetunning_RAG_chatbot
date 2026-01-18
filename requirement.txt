@@ -1,0 +1,14 @@
+streamlit
+langchain
+langchain_community
+langchain_groq
+langchain_huggingface
+sentence-transformers
+chromadb
+torch
+transformers
+requests
+beautifulsoup4
+accelerate
+bitsandbytes
+python-dotenv
